@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
+<html>
+    <head>
+        
+<link rel="stylesheet" href="progress.css">
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>portfolio</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <style>
+            
+                    body {
+            background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+            height: 250vh;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+            @keyframes gradient {
+                0% {
+                    background-position: 0% 50%;
+                }
+                50% {
+                    background-position: 100% 50%;
+                }
+                100% {
+                    background-position: 0% 50%;
+                }
+            }
+            .bg{
+                position:absolute;
+                top:5%;
+                left:48%;
+                font-weight:700;
+                
+                transform:translate(-50%,-50%);
+                font-size:30px;
+                background:linear-gradient(black,purple);
+                -webkit-text-fill-color: transparent;
+                -webkit-background-clip: text;
+                
+
+            }
+            
+            .n{
+                position:absolute;
+                top:5%;
+                color:black;
+                left:20%;
+                
+                transform:translate(-50%,-50%);
+                font-size:30px;
+            }
+            div.img1{
+                display:flex;position:fixed;height:200px; width:200px;top:-1px;left:50px;background:white;
+                border-radius:10px;
+                animation:border 5s infinite;
+                border:5px solid purple;
+                box-shadow: 5px 5px 5px purple;
+                z-index:1;
+
+    
+            }
+            div.sticky{
+                display:flex;
+                width:300px;
+                height:300px;
+                margin-bottom: 50px;
+                margin-top:210px;
+                margin-left:40px;
+                padding-left:0px;
+                padding: 50px;
+                position:fixed;
+                background:white;
+                border-radius:10px;
+                animation:border 5s infinite;
+                border:5px solid purple;
+                box-shadow: 12px 10px 15px purple;
+                z-index:2;
+                
+                
+            }
+            @keyframes border{
+              0%{border-color:aqua};
+              50%{border-color:blueviolet};
+              100%{border-color:palevioletred};
+            }
+            .pid{
+                display:block;
+                
+                position:absolute;
+                /* background:linear-gradient(purple,black); */
+                font-size:16px;
+                color:#343434 ;
+                left:20px;
+                right:60px;
+                text-align:left;
+                line-height: 40px;               
+                font-weight: 620;
+                letter-spacing: 1px;
+                /* font-family:"Monaco",Monospace ; */
+                    border-left-width: 5px;
+                    border-left-style: solid;
+                    border-left-color: purple;
+                    padding-top: 8px;
+                    padding-right: 20px;
+                    padding-bottom: 8px;
+                    padding-left: 20px;
+            }
+            .container{
+                width:850px;
+                height:320vh;
+                background-color: aliceblue;
+                margin-left:550px;
+                margin-right:10px;
+                padding-right:10px;
+                border-radius:10px;
+                animation:border 5s infinite;
+                border:5px solid purple;
+                box-shadow:12px 10px 25px purple;
+                padding-top:0px;
+                margin-top:0px;
+                top:0%;
+            }
+            
+        </style>
+    </head>
+    <body>
+            <div class="img1">
+                <img style="object-fit: contain;" src="./IMG_20250510_112828_323.webp" alt="none"/>
+            </div>
+            <div class="sticky">
+                <h1 class="n">Deeba</h1><h1 class="bg">Shabreen</h1>
+              <p class="pid"> Skilled and motivated computer science student seeking a software developer position proficient in Java,Javascript,Php,ReactJS, Python and Sql. <br/>Dealt with innovation and always looking forward to upskill myself and learn!.</p>
+            </div>
+            <div class="container">
+                <section id="cv_education ">
+                    <div class="section_title ">
+                        <h3>Education</h3>
+                    </div>
+                    <div class="fn_cs_boxed_list ">
+                        <ul>
+                            <li>
+                                <div class="item ">
+                                    <div class="item_top ">
+                                        <h3 style="font-weight: 500;">Manipal University Jaipur (Online) [ 2025 — 2027 ]</h3>
+                                    </div>
+                                    <h5 style="font-weight: 400;">[ MCA- Master's in Computer Application ]; CGPA: 9/10 </h5>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item ">
+                                    <div class="item_top ">
+                                        <h3 style="font-weight: 500;">Bishop Cotton Women's Christian College [ 2021 — 2024 ]</h3>
+                                    </div>
+                                    <h5 style="font-weight: 400;">[ BCA- Bachelor's in Computer Application ]; CGPA: 8.85/10 </h5>
+                                </div>
+                            </li>
+                            
+                            <li>
+                                <div class="item ">
+                                    <div class="item_top ">
+                                        <h3 style="font-weight: 500;">Bishop Cotton Women's independent PU college [ 2019 — 2021 ]</h3>
+                                    </div>
+                                    <h4 style="font-weight: 400;">[ Higher Secondary Education - PCBH ]; Percentage: 88%</h4>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item ">
+                                    <div class="item_top ">
+                                        <h3 style="font-weight: 500;">Aryan Presidency school [ 2009— 2017 ]</h3>
+                                    </div>
+                                    <h4 style="font-weight: 400;">[ Karnataka State Board ]; Percentage: 87.8%</h4>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+                <!-- /CV: Education-->
+
+                <!-- Internship sectiom -->
+                <section id="cv_experience ">
+                    <div class="section_title ">
+                        <h3>Internships</h3>
+                    </div>
+                    <div class="fn_cs_boxed_list ">
+                        <ul>
+                            <li>
+                                <div class="item ">
+                                    <div class="item_top ">
+                                        <h5>Topper Shiksha</h5>
+                                    </div>
+                                    <h3>Python Coding Trainer</h3>
+                                    <p>
+                                        <ul>
+                                            <li>
+                                                Taught fundamental programming concepts including data structures, algorithms, and object-oriented programming.
+                                            </li>
+                                            
+                                        </ul>
+                                    </p>
+                                </div>
+                            </li>
+                            </ul>
+                        </div>
+
+                </section>
+                <!-- Internship -->
+
+                <!-- CV: Skills-->
+                    <div class="section_title ">
+                        <h3>Technical Skills</h3>
+                    </div>
+                    <div class="range" style="--p:85">
+                        <div class="range__label">JAVA</div>
+                      </div>
+                      <br>
+                      <br>
+                      <div class="range" style="--p:85">
+                        <div class="range__label">JAVASCRIPT</div>
+                      </div>
+                      <br>
+                      <br>
+                      <div class="range" style="--p:85">
+                        <div class="range__label">REACTJS</div>
+                      </div>
+                      <br>
+                      <br>
+                      <div class="range" style="--p:75">
+                        <div class="range__label">PYTHON</div>
+                      </div>
+                      <br>
+                      <br>
+                      <div class="range" style="--p:85">
+                        <div class="range__label">SQL</div>
+                      </div>
+                <!-- CV: Skills-->
+
+
+                <!-- CV: project -->
+                <section id="cv_experience ">
+                    <div class="section_title ">
+                        <h3>Projects</h3>
+                    </div>
+                    <div class="fn_cs_boxed_list ">
+                        <ul>
+                            <li>
+                                <div class="item ">
+                                    <div class="item_top ">
+                                        <h5>Wild Oasis-Hotel Booking Management System </h5>
+                                    </div>
+                                    <h3>FullStack Developer</h3>
+                                    <p>
+                                        <ul>
+                                            <li>
+                                                Developed a hotel booking management system for employees, featuring secure Supabase powered user authentication and ReactQuery for efficient data management with dark and light mode.
+                                            </li>
+                                            <li>
+                                                Github Repo Link: <a href="https://github.com/Deeba132/repo1">https://github.com/Deeba132/repo1</a>
+                                            </li>
+                                        </ul>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item ">
+                                    <div class="item_top ">
+                                        <h5>JAVA+REACTJS Invoice Management System </h5>
+                                    </div>
+                                    <h3>FullStack Developer</h3>
+                                    <p>
+                                        <ul>
+                                            <li>
+                                                Developed a Fullstack CRUD based Invoice management system using Springboot for API building, PostgreSQL for Database and REACTJS+TailwindCSS for UI development.
+                                            </li>
+                                            <li>
+                                                Github Repo InvoiceUI Link: <a href="https://github.com/Deeba132/Invoice-UI">https://github.com/Deeba132/Invoice-UI</a>
+                                            </li>
+                                            <li>
+                                                Github Repo Invoice-Backend Link: <a href="https://github.com/Deeba132/Invoice-Backend-">https://github.com/Deeba132/Invoice-Backend-</a>
+                                            </li>
+                                        </ul>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item ">
+                                    <div class="item_top ">
+                                        <h5>Journal App-Let's Journal</h5>
+                                    </div>
+                                    <h3>Frontend Developer</h3>
+                                    <p>
+                                        <ul>
+                                            <li>
+                                                Developed a personal journal SPA using ReactJS and IndexedDB for offline data storage with increased performance by reducing page load time by 35% implemented with lazy loading.
+                                            </li>
+                                            <li>
+                                                Live project link: <a href="https://deeba132.github.io/Journal/">https://deeba132.github.io/Journal/</a>
+                                        </ul>
+                                </div>
+                                </li>
+                        </ul>
+                    </div>
+                </section>
+                <!-- /CV: Project Section -->
+
+                <!-- CV: certifications -->
+                <section id="cv_experience ">
+                    <div class="section_title ">
+                        <h3>Certifications</h3>
+                    </div>
+                    <div class="fn_cs_boxed_list ">
+                        <ul>
+                            <li>
+                                <div class="item ">
+                                    <div class="item_top ">
+                                        <h5>Full-Stack React with Spring Boot: Unit 1</h5>
+                                    </div>
+                                    <h3>Coursera - Nov 2025</h3>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item ">
+                                    <div class="item_top ">
+                                        <h5>SQL (Intermediate)</h5>
+                                    </div>
+                                    <h3>HackerRank- July 2025</h3>
+                                </div>
+                            </li>
+
+                            <li>
+                                <div class="item ">
+                                    <div class="item_top ">
+                                        <h5>The Ultimate React Course 2025: React,NextJS,Redux and more</h5>
+                                    </div>
+                                    <h3>Udemy - May 2025</h3>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item ">
+                                    <div class="item_top ">
+                                        <h5>Front-End Development Course</h5>
+                                    </div>
+                                    <h3>Udemy - August 2024</h3>
+                                </div>
+                            </li>
+
+                        </ul>
+                    </div>
+                </section>
+                <!-- /CV: certifications  -->
+                <!-- CV: Data2 -->
+                <section id="cv_biography ">
+                    <div class="section_title ">
+                        <h3>Biography</h3>
+                    </div>
+                    <div class="fn_cs_info_items ">
+                        <ul>
+                            <li>
+                                <p>Name: <span>Deeba Shabreen</span></p>
+                            </li>
+                            <li>
+                                <p>Birthday: <span>March 1st,2002</span></p>
+                            </li>
+                            <li>
+                                <p>Languages: <span>English, Kannada, Hindi, Urdu</span></p>
+                            </li>
+                            <li>
+                                <p>Age: <span>23 Years</span></p>
+                            </li>
+                            <li>
+                                <p>Nationality: <span>Indian</span></p>
+                            </li>
+                            <li>
+                                <p>Address: <span>Karnataka, Bangalore</span></p>
+                            </li>
+                            <li>
+                                <p>Phone: <span><a href="tel:+91 8431200105 ">(+91) 8431200105</a></span></p>
+                            </li>
+                            <li>
+                                <p>Email: <span><a href="mailto:deebsshab@gmail.com ">deebsshab@gmail.com</a></span></p>
+                            </li>
+                            <li>
+                                <p>Publications <span><a href="https://medium.com/@deebashabreen/spring-boot-inverse-of-control-dependency-injection-67d8e035f03d">Spring Boot- Inverse of Control & Dependency Injection</a></span></p>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+                <!-- /CV: Biography Section -->
+
+                <!-- CV: Interests and Hobbies-->
+                <div class="section_title ">
+                        <h3>Interests and Hobbies</h3>
+                    </div>
+                    <div class="range" style="--p:85">
+                        <div class="range__label">Book-Reading</div>
+                      </div>
+                      <br>
+                      <br>
+                      <div class="range" style="--p:95">
+                        <div class="range__label">Cafe Hopping</div>
+                      </div>
+                      <br>
+                      <br>
+                      <div class="range" style="--p:100">
+                        <div class="range__label">Badminton</div>
+                      </div>
+                      <br>
+                      <br>
+                      </div>
+                      
+                <!-- CV: Interests and Hobbies -->
+
+            </div>
+            <!-- /CV Content Side -->
+
+        </div>
+        <!-- CV Inner -->
+    </div>
+    <!-- /Modal CV Card -->
+</div>
+<!-- Scripts -->
+<script type="text/javascript " src="js/jquery.js?ver=4 "></script>
+<script type="text/javascript " src="js/isotope.js "></script>
+<script type="text/javascript " src="js/magnific.js "></script>
+<script type="text/javascript " src="js/animated-headlines.js?ver=4 "></script>
+<script type="text/javascript " src="js/waypoints.js?ver=4 "></script>
+<!--[if lt IE 10]> <script type="text/javascript " src="js/ie8.js "></script> <![endif]-->
+<script type="text/javascript " src="js/init.js?ver=4 "></script>
+<!-- /Scripts -->
+
+
+
+            
+
+            
+        
+        <!--[if lt IE 7]>
+            <p class="browsehappy">You are using an <strong>outdated</strong> browser. Please <a href="#">upgrade your browser</a> to improve your experience.</p>
+        <![endif]-->
+        
+    </body>
+</html>
